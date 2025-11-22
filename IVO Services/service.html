@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IVO Services — Services & Pricing</title>
+  <meta name="description" content="IVO Services: identity verification and communication risk analysis with human review, age/ID checks, and deepfake screening.">
+  <style>
+    /* NAVIGATION */
+    .navbar {
+      background-color: #ffffff;
+      border-bottom: 1px solid #eaeaea;
+      padding: 0.7rem 0;
+      position: sticky;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 1rem;
+    }
+    .nav-logo {
+      font-size: 1.25rem;
+      font-weight: 800;
+      text-decoration: none;
+      color: #1c1c1c;
+      letter-spacing: .3px;
+    }
+    .nav-menu {
+      list-style: none;
+      display: flex;
+      gap: 1.25rem;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-menu li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 600;
+      transition: color 0.2s ease;
+    }
+    .nav-menu li a:hover,
+    .nav-menu li a.active { color: #0a66ff; }
+
+    /* LAYOUT */
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color: #1f1f1f; background: #fff; }
+    .section { padding: 2.5rem 1rem; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    h1, h2, h3 { line-height: 1.2; margin: 0 0 .5rem; }
+    .lead { font-size: 1.1rem; line-height: 1.7; color: #333; margin-top: .25rem; }
+    .muted { color: #666; }
+
+    /* GRID/CARDS */
+    .grid {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      margin-top: 1.5rem;
+    }
+    .card {
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 1.25rem;
+      background: #fff;
+    }
+    .badge {
+      display: inline-block;
+      font-size: .8rem;
+      background: #eef3ff;
+      color: #0a66ff;
+      border: 1px solid #dfe7ff;
+      padding: .2rem .5rem;
+      border-radius: 999px;
+      margin-left: .35rem;
+      vertical-align: middle;
+    }
+    .price {
+      font-size: 1.9rem;
+      font-weight: 800;
+      margin: .25rem 0 .9rem;
+    }
+    ul { padding-left: 1.1rem; }
+    .note, .callout {
+      background: #fafafa;
+      border: 1px solid #eee;
+      border-radius: 10px;
+      padding: 1rem;
+      margin-top: 1rem;
+      font-size: .96rem;
+    }
+    .callout.privacy { background: #f8fffa; border-color: #dff2e3; }
+    .cta-row {
+      display: flex;
+      gap: .75rem;
+      flex-wrap: wrap;
+      margin-top: 1rem;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: .6rem 1rem;
+      font-weight: 700;
+      transition: .2s;
+    }
+    .btn.primary {
+      background: #0a66ff;
+      border-color: #0a66ff;
+      color: #fff;
+    }
+    .btn:hover { transform: translateY(-1px); }
+
+    .section-divider { margin: 2.5rem 0; border: 0; border-top: 1px solid #eee; }
+
+    /* FAQ */
+    .faq h2 { margin-bottom: .25rem; }
+    .faq dt { font-weight: 800; margin-top: 1rem; }
+    .faq dd { margin: .35rem 0 1rem; color: #333; }
+
+    footer { padding: 2rem 1rem; border-top: 1px solid #eee; color: #666; text-align: center; font-size: .95rem; }
+  </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">IVO Services</a>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About IVO</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="why.html">Why IVO</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<section class="section">
+  <div class="container">
+    <h1>Services & Pricing</h1>
+    <p class="lead">Clear, confidential services designed to protect you from online deception. No judgment — just facts you can trust.</p>
+  </div>
+</section>
+
+<!-- SERVICES GRID -->
+<section class="section">
+  <div class="container grid">
+
+    <!-- Identity Verification -->
+    <article class="card">
+      <h2>Identity Verification <span class="badge">Human review · Age & ID · Deepfake screen</span></h2>
+      <div class="price">$15 <span class="muted">per person</span></div>
+      <ul>
+        <li>Government-issued ID review (passport, license, national ID)</li>
+        <li>Face match: ID photo ↔ live selfie or live video call</li>
+        <li>Age confirmation (18+ or 21+ depending on context)</li>
+        <li>Deepfake / AI manipulation indicators screening</li>
+        <li>Final status: <strong>Verified</strong> / <strong>Not Verified</strong> / <strong>Inconclusive</strong> (with short notes)</li>
+      </ul>
+
+      <div class="note">
+        <strong>Requester verification is required.</strong><br>
+        This prevents misuse and keeps the process fair and safe for both parties.
+      </div>
+
+      <div class="note">
+        <strong>Other person’s participation:</strong><br>
+        We contact them only for identity checks, and only with their consent.  
+        If they decline or do not respond, the result is <em>“Verification Declined / Not Completed.”</em>
+      </div>
+
+      <div class="note">
+        <strong>Handling inconsistencies:</strong><br>
+        If mismatches or anomalies appear, we notify the person being verified and allow them to correct errors.  
+        Unresolved issues result in <em>“Inconsistency Detected / Not Verified.”</em>
+      </div>
+
+      <div class="callout privacy">
+        <strong>Privacy:</strong>  
+        We never share copies of IDs or personal documents.  
+        You receive a secure <em>verification result</em> only.
+      </div>
+
+      <div class="cta-row">
+        <a href="start-identity.html" class="btn primary">Start Identity Check</a>
+        <a href="sample-identity-report.html" class="btn">View Sample Report</a>
+      </div>
+    </article>
+
+    <!-- Communication Analysis -->
+    <article class="card">
+      <h2>Communication Risk Analysis <span class="badge">Chats · Emails · Profiles</span></h2>
+      <div class="price">$15 <span class="muted">per case</span></div>
+      <ul>
+        <li>Review of chats, DMs, dating messages, emails, and social profiles</li>
+        <li>Optional voice or video clip review (if voluntarily provided)</li>
+        <li>Detection of catfishing, manipulation, coercion, or scam patterns</li>
+        <li>Timeline and consistency check of their claims</li>
+        <li>Risk summary + safe next-step recommendations</li>
+      </ul>
+
+      <div class="note">
+        <strong>No identification required for this service.</strong>  
+        We do not contact the other party — analysis is based solely on what you choose to share.
+      </div>
+
+      <div class="cta-row">
+        <a href="start-analysis.html" class="btn primary">Start Communication Review</a>
+        <a href="sample-analysis-report.html" class="btn">View Sample Report</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <hr class="section-divider" />
+
+    <!-- ETHICS & PRIVACY -->
+    <div class="callout">
+      <h3>Ethics & Privacy</h3>
+      <ul>
+        <li>All information is <strong>voluntarily submitted</strong> by you or the person being verified.</li>
+        <li>IVO Services does <strong>not</strong> hack, spy, track devices, or collect hidden data.</li>
+        <li>We do <strong>not</strong> access police records, criminal databases, or classified systems.</li>
+        <li>We do <strong>not</strong> perform background checks or private investigations.</li>
+        <li><strong>Confidentiality:</strong> IDs and documents are never shared. Clients receive results only.</li>
+        <li>If a party declines, the result is: <em>“Verification Declined / Incomplete.”</em></li>
+      </ul>
+    </div>
+
+    <hr class="section-divider" />
+
+    <!-- FAQ -->
+    <section class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">FAQ</h2>
+      <dl>
+        <dt>Do you verify the requester?</dt>
+        <dd>Yes — for Identity Verification services. For Communication Analysis, you may remain private.</dd>
+
+        <dt>Do you contact the other person?</dt>
+        <dd>Only if Identity Verification is requested and only with their consent.</dd>
+
+        <dt>Why verify the requester first?</dt>
+        <dd>To prevent abuse and maintain fairness. If you ask for someone else’s verification, you must be verified too.</dd>
+
+        <dt>What if inconsistencies appear?</dt>
+        <dd>The person being verified is notified and given a chance to correct them. If unresolved, the result becomes “Not Verified.”</dd>
+
+        <dt>Do you hack or collect hidden data?</dt>
+        <dd>No. IVO only uses voluntarily provided content.</dd>
+
+        <dt>Is this a background check?</dt>
+        <dd>No. This is not a PI service. We provide identity verification and communication risk analysis only.</dd>
+      </dl>
+    </section>
+  </div>
+</section>
+
+<!-- Refund & Reschedule Policy -->
+<section id="policy" class="bg-white border border-gray-200 rounded-xl p-6 mt-10 max-w-6xl mx-auto">
+  <h3 class="text-lg font-semibold mb-2">Refund & Reschedule Policy</h3>
+
+  <p class="text-gray-700 text-sm mb-3">
+    Once a verification has been completed, or the scheduled verification day has arrived,
+    <strong>no refunds</strong> can be issued.
+  </p>
+
+  <p class="text-gray-700 text-sm mb-3">
+    You may reschedule up to <strong>two times</strong> at no extra cost.  
+    A third reschedule requires a new payment. After that, you may again reschedule two more times per payment cycle.
+  </p>
+
+  <p class="text-gray-700 text-sm mb-3">
+    Reschedule requests must be made at least <strong>6 hours</strong> before the appointment.
+  </p>
+
+  <p class="text-gray-700 text-sm mb-3">
+    If one party denies verification after the other has already completed theirs, the verified person will be notified that the request was rejected.  
+    The unverified party receives no report.
+  </p>
+
+  <p class="text-gray-700 text-sm mb-3">
+    IVO cannot verify anyone who does not appear for the process or who cannot prove they are a real person.
+  </p>
+
+  <p class="text-gray-700 text-sm mb-3">
+    Even though scammers often avoid verification, IVO will never label someone “a scammer.”  
+    We only share communication-based risk patterns — never accusations.
+  </p>
+
+  <p class="text-gray-700 text-sm mb-3">
+    If a verification attempt is disrupted due to the other party refusing or delaying,
+    IVO may offer a <strong>one-time courtesy communication analysis</strong> for the verified party.
+  </p>
+
+  <p class="text-gray-700 text-sm italic">
+    Our goal is to help you complete verification safely and fairly — without pressure or judgment.
+  </p>
+</section>
+
+<footer>
+  © <span id="year"></span> IVO Services. All rights reserved.
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
